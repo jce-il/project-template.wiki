@@ -2,9 +2,9 @@
 
 ## Team Members
 <a href="https://github.com/torvalds">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
+<img src="https://avatars2.githubusercontent.com/u/26038473?v=3&s=460" alt="Nir Cohen" width="100" height="100">
 <a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
+<img src="https://avatars2.githubusercontent.com/u/26038435?v=3&s=460" alt="Netanel Morli" width="100" height="100">
 <a href="https://github.com/jeresig">
 <img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
 <a href="https://github.com/schacon">
