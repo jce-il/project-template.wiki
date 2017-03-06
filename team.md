@@ -16,13 +16,11 @@ We are 5 friends from the beginning of the school year, each of us specializes i
 ## Team Values
 
 0. C++,C,Java
-0. 
-0. C
+0. HTML5, CSS, JavaScript
+0. Linux,Windows
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+We discuss development at our [gitter channel](https://gitter.im/jce-il/Bishvil-Crew)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+Please post suggestions and bug report as issues. 
 
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
