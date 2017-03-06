@@ -15,8 +15,8 @@ We are 5 friends from the beginning of the school year, each of us specializes i
 
 ## Team Values
 
-0. C++
-0. B
+0. C++,C,Java
+0. 
 0. C
 
 ## Team Communication
