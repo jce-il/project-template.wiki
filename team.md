@@ -1,5 +1,3 @@
-# Team Page
-
 ## Team Members
 <a href="https://github.com/torvalds">
 <img src="https://avatars2.githubusercontent.com/u/26038473?v=3&s=460" alt="Nir Cohen" width="100" height="100">
@@ -13,7 +11,7 @@
 <img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Roi Sheni" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 5 friends from the beginning of the school year, each of us specializes in a different programming language, our average age is 26
 
 ## Client
 
