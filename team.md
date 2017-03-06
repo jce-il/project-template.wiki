@@ -13,14 +13,9 @@
 ## Team Diversity
 We are 5 friends from the beginning of the school year, each of us specializes in a different programming language, our average age is 26
 
-## Client
-
-### Other stakeholders in the project
-- Course team
-
 ## Team Values
 
-0. A
+0. C++
 0. B
 0. C
 
