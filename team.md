@@ -48,5 +48,3 @@ that they are unable to get otherwise, to organize fun-days for children who are
 
 We discuss development at our [gitter channel](https://gitter.im/Salametcom2017/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
